@@ -1,5 +1,7 @@
 # VitalGuard C3 - The Sovereign Sentinel
 
+![VitalGuard C3 demo](demo.gif)
+
 <div align="center">
 
 ![Next.js](https://img.shields.io/badge/Next.js%2014-black?style=for-the-badge&logo=next.js&logoColor=white)
